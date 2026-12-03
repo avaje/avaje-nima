@@ -142,13 +142,13 @@ final class DNimaBuilder implements Nima.Builder {
     lifecycle.postStop(beanScope::close, 1000);
 
     final HttpRouting.Builder routeBuilder = beanScope.get(HttpRouting.Builder.class);
-    beanScope.list(Filter.class).forEach(routeBuilder::addFilter);
-    beanScope.list(HttpFeature.class).forEach(routeBuilder::addFeature);
+    beanScope.listByPriority(Filter.class).forEach(routeBuilder::addFilter);
+    beanScope.listByPriority(HttpFeature.class).forEach(routeBuilder::addFeature);
     if (configBuilder == null) {
       configBuilder = beanScope.get(WebServerConfig.Builder.class);
     }
 
-    beanScope.list(ServerFeature.class).forEach(configBuilder::addFeature);
+    beanScope.listByPriority(ServerFeature.class).forEach(configBuilder::addFeature);
     if (health) {
       HealthPlugin.apply(lifecycle, routeBuilder);
     }
