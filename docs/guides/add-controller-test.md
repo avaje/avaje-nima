@@ -52,7 +52,7 @@ archetype-generated projects — verify before proceeding):
 <dependency>
   <groupId>io.avaje</groupId>
   <artifactId>junit</artifactId>
-  <version>1.8</version>
+  <version>17.0</version>
   <scope>test</scope>
 </dependency>
 ```

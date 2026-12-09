@@ -24,11 +24,11 @@
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <avaje.config.version>5.2</avaje.config.version>
-    <avaje.inject.version>12.7</avaje.inject.version>
-    <avaje.jsonb.version>3.16</avaje.jsonb.version>
-    <avaje.http.version>3.12.1</avaje.http.version>
-    <avaje.metrics.version>10.4</avaje.metrics.version>
-    <avaje.validator.version>2.18</avaje.validator.version>
+    <avaje.inject.version>12.8</avaje.inject.version>
+    <avaje.jsonb.version>3.17</avaje.jsonb.version>
+    <avaje.http.version>3.13</avaje.http.version>
+    <avaje.metrics.version>10.5</avaje.metrics.version>
+    <avaje.validator.version>2.19</avaje.validator.version>
     <avaje.record.builder.version>1.4</avaje.record.builder.version>
     <avaje.spi.version>2.17</avaje.spi.version>
     <avaje.prisms.version>2.2</avaje.prisms.version>
